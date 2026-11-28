@@ -1,7 +1,10 @@
 #![feature(min_specialization)]
 #![feature(rustc_private)]
 #![feature(map_try_insert)]
+#![feature(register_tool)]
+#![register_tool(lint)]
 
+extern crate rustc_abi;
 extern crate rustc_ast;
 extern crate rustc_const_eval;
 extern crate rustc_data_structures;

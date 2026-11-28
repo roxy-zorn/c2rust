@@ -1,7 +1,7 @@
 use serde::{Deserialize, Serialize};
 
 use rustc_middle::mir::{BasicBlock, Local};
-use rustc_target::abi::FieldIdx;
+use rustc_abi::FieldIdx;
 
 #[derive(Serialize, Deserialize)]
 #[serde(remote = "FieldIdx")]

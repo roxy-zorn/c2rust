@@ -1,6 +1,5 @@
 #![feature(min_specialization)]
 #![feature(rustc_private)]
-#![feature(map_try_insert)]
 
 extern crate rustc_ast;
 extern crate rustc_const_eval;
