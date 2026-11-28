@@ -4,7 +4,7 @@
 // we can go over this one if you want because it'll involve a small tweak to the pdg code
 
 use crate::{
-    graph::{Graph, Graphs},
+    graph::{Graph, Graphs, NodeId},
     util::Duplicates,
 };
 
@@ -20,7 +20,7 @@ impl Graphs {
 impl Graph {
     /// Assert that a graph's head has no source, as the head should be the root source.
     pub fn assert_head_has_no_source(&self) {
-        assert_eq!(self.nodes[0usize.into()].source, None);
+        assert_eq!(self.nodes[NodeId::from_u32(0)].source, None);
     }
 }
 
